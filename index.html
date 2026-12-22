@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ruleta de casino</title>
+
+    <link rel="stylesheet" href="ruleta.css">   
+    <script src="ruleta.js" defer></script>
+  </head>
+
+  <body>
+    <main>
+      <h1>Ruleta de casino</h1>
+
+      <p>Elige un número del 0 al 36 y realiza tu apuesta.</p>
+
+      <label for="cantidad">Cantidad a apostar (€):</label>
+      <input type="number" id="cantidad" min="1" placeholder="Ejemplo: 10">
+
+      <label for="numero">Número elegido (0-36):</label>
+      <input type="number" id="numero" min="0" max="36" placeholder="Ejemplo: 17">
+
+      <button type="button" onclick="jugar()">Girar la ruleta</button>
+
+      <section id="resultado">
+        <h2>Resultado</h2>
+        <p id="numero-ruleta">La ruleta está esperando...</p>
+        <p id="mensaje"></p>
+        <p id="premio"></p>
+      </section>
+
+      <section id="marcador">
+        <h2>Estadísticas</h2>
+        <p id="saldo">Saldo acumulado: 0 €</p>
+        <p id="ganadas">Apuestas ganadas: 0</p>
+        <p id="perdidas">Apuestas perdidas: 0</p>
+      </section>
+
+      <button type="button" onclick="reiniciar()">Reiniciar partida</button>
+    </main>
+  </body>
+</html>
